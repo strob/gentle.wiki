@@ -7,3 +7,7 @@ The acoustic model was created using a multi-splice deep neural network. It was 
 A new bigram language model is built every time you run Gentle to fit the words contained in your transcript.
 
 After recognition, the speech is split into phonemes using a version of [The CMU Pronouncing Dictionary](http://www.speech.cs.cmu.edu/cgi-bin/cmudict). The phoneme set is based on [ARPAbet](https://en.wikipedia.org/wiki/Arpabet).
+
+### Building your own model
+
+We do not yet support alignment using other acoustic models or alignment in languages other than English. However we would like to! In future versions it may be possible to swap out the model for one better-suited to your domain or trained on another language.
